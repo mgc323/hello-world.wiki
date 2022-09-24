@@ -28,3 +28,5 @@ This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 ## Topic Subtitle 1
 
 This is more text in the test page...
+
+[[This links to the second page|second-page]]
