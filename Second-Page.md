@@ -1,4 +1,4 @@
 This is the second test page...
 
 
-[Page Name](/)
+[Page Name](wiki/)
